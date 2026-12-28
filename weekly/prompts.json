@@ -1,0 +1,37 @@
+[
+ {
+  "name": "intel_weak",
+  "week": 11,
+  "prompt": "Who are the competitors of an AI market research tool?"
+ },
+ {
+  "name": "intel_persona",
+  "week": 11,
+  "prompt": "Act as a product manager at a company that competes with InsightFlow.\n\nContext: InsightFlow is a new AI market research tool. It helps product managers at small software companies read market reports, customer reviews and competitor pages, and turns them into a short brief with a link behind every claim.\n\nTask: describe your own product, which is imaginary. Give its name, its three main features, who buys it, and the one weakness you would worry about.\n\nExample of the level of detail I want: \"Feature: weekly alerts when a competitor changes its pricing page.\"\n\nFormat: five bullet points, at most 25 words each. Tone: plain, no advertising words."
+ },
+ {
+  "name": "intel_table",
+  "week": 11,
+  "prompt": "Act as a product manager who has to brief a founder in two minutes.\n\nContext: InsightFlow is a new AI market research tool for product managers at small software companies. It reads reports, reviews and competitor pages and writes a short brief with a link behind every claim. Two imaginary competitors: the first is described here, the second is a general-purpose chat assistant with web search.\n\nFirst competitor:\n{intel_persona}\n\nTask: compare the three.\n\nFormat: a markdown table with the columns Product, Key features, Pricing model, Unique selling point. Three rows, at most 20 words a cell. Then one line starting \"Gap:\" with the need that none of the three meets.\nRules: these are imaginary products, so do not name real companies and do not invent numbers of users."
+ },
+ {
+  "name": "intel_gtm",
+  "week": 11,
+  "prompt": "Act as a go-to-market lead who has launched software for small companies.\n\nContext, a comparison of our product InsightFlow with two competitors:\n{intel_table}\n\nTask: write a go-to-market summary for InsightFlow built on the gap.\nFormat: exactly two paragraphs of 60 to 90 words. The first says who to sell to first and why. The second says how to reach them in the first 90 days and the one number to watch.\nTone: plain and specific. No slogans. Mark every figure you assume with (assumed)."
+ },
+ {
+  "name": "commute_persona",
+  "week": 12,
+  "prompt": "Act as an expert qualitative researcher who studies daily travel in Indian cities.\n\nContext: I am designing one feature for an existing metro app in Bengaluru. The problem: people who take the metro do not know how they will cover the last two or three kilometres from the station to the office, or what it will cost.\n\nTask: write one user persona.\nInclude: a name and a short background; how they travel now, step by step; three frustrations; how the journey makes them feel; what would make them change; and a journey map as a table with the columns Step, Action, Thought, Feeling, Pain.\nFormat: headings and bullet points, at most 350 words. Tone: factual.\nRule: this persona is a guess to be tested. Do not invent statistics or quote real people."
+ },
+ {
+  "name": "commute_requirements",
+  "week": 12,
+  "prompt": "Act as a senior product manager writing for engineers.\n\nContext: a new feature called Last Mile inside a Bengaluru metro app. While the rider is still on the train, it shows the ways to get from the arrival station to the destination, with time, cost and whether each can be found right now. The rider:\n{commute_persona}\n\nTask: write the requirements.\nExample of a good functional requirement: \"The rider can see shared autos, buses and walking for the last stretch, sorted by arrival time.\"\nExample of a good non-functional requirement: \"The list appears within 2 seconds on a 4G phone.\"\n\nFormat: 6 functional requirements, 5 non-functional requirements, then a table of HEART metrics (Happiness, Engagement, Adoption, Retention, Task success) with one signal and one metric each. One sentence per requirement. Each must be possible to test.\nTone: precise."
+ },
+ {
+  "name": "commute_challenge",
+  "week": 12,
+  "prompt": "Act as a sceptical metro operations manager.\n\nHere are the requirements for a feature called Last Mile:\n{commute_requirements}\n\nTask: name the three requirements most likely to fail in real life in Bengaluru and say why, in one sentence each. Then name one thing that is missing.\nFormat: a numbered list. Tone: blunt but fair."
+ }
+]
