@@ -23,6 +23,8 @@ Fourteen product projects, from finding a problem to a priced, tested plan. They
 | 8 | [ReelRocket](weekly/08-reelrocket-prd.md) | Full PRD, analytics events, PR-FAQ |
 | 9 | [Sukoon](weekly/09-sukoon-pricing.md) | Pricing and growth for a mental health app |
 | 10 | [FitStart](weekly/10-fitstart-retention.md) | Funnel, growth loop, test size |
+| 11 | [InsightFlow](weekly/11-insightflow-competitive-intel.md) | Competitor research with prompts, and correcting what the model got wrong |
+| 12 | [Last Mile](weekly/12-last-mile-commuter.md) | A feature for metro riders: persona, requirements, HEART, mock-ups |
 
 ## How to read these
 
