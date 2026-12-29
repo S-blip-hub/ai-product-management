@@ -11,6 +11,12 @@ Fourteen product projects, from finding a problem to a priced, tested plan. They
 | **Recruitment Agent** (semester 2) | An AI agent that reads resumes, shows the proof behind each claim, recommends who to meet and offers interview times. A person makes every decision | [Its own repository](https://github.com/S-blip-hub/recruitment-agent) |
 | **Campus Connect** (semester 1) | Full PRD for an AI study-group matchmaker, with a working matcher: all its groups share a free slot, against 9% of random groups, on invented students | [PRD](campus-connect/PRD.md) · [PDF](campus-connect/PRD.pdf) · [matcher](campus-connect/matcher.py) |
 
+## An experiment on real players
+
+| Project | What it is | See |
+|---|---|---|
+| **A/B test on 90,189 players** | Should a game move its first gate from level 30 to level 40? Retention, confidence intervals, test size, and a check of the split. Answer: keep it at 30 | [Analysis](ab-test/README.md) · [code](ab-test/analyse.py) |
+
 ## Weekly projects
 
 | Week | Project | Practises |
