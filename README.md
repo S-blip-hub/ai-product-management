@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/S-blip-hub/ai-product-management/actions/workflows/tests.yml/badge.svg)](https://github.com/S-blip-hub/ai-product-management/actions/workflows/tests.yml)
 
-Fourteen product projects, from finding a problem to a priced, tested plan. They follow the briefs of the Certificate Program in Product Management and Agentic AI (Vishlesan i-Hub, IIT Patna, 2025-26). I took the course in 2025-26 and wrote these versions in December 2026 as portfolio work.
+Fourteen product projects, from finding a problem to a priced, tested plan. They follow the briefs of the Certificate Program in Product Management and Agentic AI (Vishlesan i-Hub, IIT Patna), which I took in 2025-26. The briefs come from the course. The work here is my own later portfolio version, not the course submission.
 
 ## The two large ones
 
