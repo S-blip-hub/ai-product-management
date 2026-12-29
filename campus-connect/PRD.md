@@ -1,6 +1,6 @@
 # Campus Connect: product requirements
 
-Shrey Singh | December 2026 | Version 1.0
+Shrey Singh | Version 1.0
 
 ## 1. Executive summary
 
